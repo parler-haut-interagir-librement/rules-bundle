@@ -1,5 +1,7 @@
 # phil/rules-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/rules-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/rules-bundle)
+
 **Symfony integration of rules: named stored rules with conditions as tagged services.**
 
 phil/rules-bundle brings the rules of `phil/rules` into a Symfony application. A rule is stored once under a stable
@@ -66,7 +68,7 @@ $rules->define('course:intro/prerequisites', 'course.access', '{"version": 1, "c
 
 ## Requirements
 
-PHP 8.5 or later with the extension `mbstring`, Symfony 8.2 or later, and Doctrine ORM 3 for the stored rules.
+PHP 8.5 or later with the extension `mbstring`, Symfony 8.2.2 or later, and Doctrine ORM 3 for the stored rules.
 
 ## Contributing
 

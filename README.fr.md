@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=4dc77a0ef0415df3b650ed6d9a7d7a6ec1d12293df133d079f6b004c95f2299a -->
+<!-- phil-dev source-sha256=661a2d0205148c1d5638001dab9273661518feae8c43dbbf0379c44eb6c55889 -->
 # phil/rules-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/rules-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/rules-bundle)
 
 **Intégration Symfony des règles : règles nommées et conservées, dont les conditions sont des services étiquetés.**
 
@@ -71,7 +73,7 @@ $rules->define('course:intro/prerequisites', 'course.access', '{"version": 1, "c
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente avec l'extension `mbstring`, Symfony 8.2 ou une version plus récente, et
+PHP 8.5 ou une version plus récente avec l'extension `mbstring`, Symfony 8.2.2 ou une version plus récente, et
 Doctrine ORM 3 pour les règles conservées.
 
 ## Contribuer
